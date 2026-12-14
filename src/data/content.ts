@@ -153,7 +153,6 @@ export const PROJECTS: ProjectItem[] = [
       en: 'Geospatial application featuring real-time weather monitoring, traffic overlays, and field supervision route tracking.',
     },
     techs: ['React', 'Vite', 'Maps API'],
-    liveUrl: 'https://teste-embraps-geo.vercel.app',
     githubUrl: 'https://github.com/KanedaN1/TESTE-EMBRAPS-GEO',
   },
   {
